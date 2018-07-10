@@ -57,10 +57,10 @@ Topics to learn:
 * Sound
 * Objects reaction
 * Configuration
-* Sound
-* Language
-* Brightness
-* Resolution
+  * Sound
+  * Language
+  * Brightness
+  * Resolution
 * Save/Load game
 * Complex objects (with independent objects inside)
 * Character maker
