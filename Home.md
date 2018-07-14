@@ -27,6 +27,9 @@ Topics to learn:
     * Puzzle camera
     * RPG camera
 * Collision
+* Visual components
+    * Materials
+    * Shaders
 * NPC’s
   * Quest guy
   * Pet/Ally that follow you
