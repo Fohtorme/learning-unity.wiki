@@ -30,6 +30,7 @@ Topics to learn:
 * Visual components
     * Materials
     * Shaders
+    * Light
 * NPC’s
   * Quest guy
   * Pet/Ally that follow you
